@@ -1,0 +1,151 @@
+
+.pokemons{
+   display: grid;
+   grid-template-columns: 1fr;
+   list-style: none;
+   margin: 0;
+   padding: 0;
+}
+
+
+
+.normal {
+   background-color: #6a6877;
+}
+.grass{
+   background-color: #77c850;
+} 
+.fire{
+   background-color: #ee7f30;
+} 
+.water{
+   background-color: #678fee;
+} 
+.ice{
+   background-color: #98d5d7;
+} 
+.ground{
+   background-color: #dfbf69;
+} 
+.flying {
+   background-color: #a98ff0;
+}
+.poison{
+   background-color: #a040a0;
+}
+.fighting{
+   background-color: #bf3029;
+}
+.psychic{
+   background-color: #f85888;
+}
+.dark{
+   background-color: #2c2a29;
+}
+.rock{
+   background-color: #b8a137;
+}
+.bug{
+   background-color: #a8b720;
+} 
+.ghost{
+   background-color: #6e5896;
+}
+.steel{
+   background-color: #8f8fd4;
+}
+.dragon{
+   background-color: #6f38f6;
+}
+.fairy{
+   background-color: #da9ae3;
+}
+.electric{
+   background-color: rgb(219, 216, 19);
+}
+
+.pokemon{
+   margin: 0.5rem;
+   padding: .5rem;
+   border-radius: 1rem;
+   display: flex;
+   flex-direction: column;
+}
+
+.pokemon .detail{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.pokemon .number{
+   color: black;
+   opacity: .4;
+   text-align: right;
+}
+
+.pokemon .name{
+   font-size: large;
+   text-transform: capitalize;
+   color: white;
+}
+
+.pokemon .detail .types{
+   list-style: none;
+   margin: 0;
+   padding: 0;
+}
+
+.pokemon .detail .types .type{
+   color: white;
+   margin: .3rem;
+   padding: .3rem;
+   border-radius: .8rem;
+   font-size: .6rem;
+   filter: brightness(1.1);
+   text-align: center;
+}
+
+.pokemon .detail img{
+   max-width: 80%;
+   height: 100px;
+   align-self: self-end;
+}
+
+.paginationButton{
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   padding: 1rem;
+}
+
+#loadMoreButton{
+   border-radius: .8rem;
+   border: none;
+   background-color: rgb(173, 30, 173);
+   color: white;
+   margin: .8rem;
+   padding: .8rem;
+   font-size: .7rem;
+   text-align: center;
+}
+
+@media screen and (min-width: 380px){
+   .pokemons{
+       grid-template-columns: 1fr 1fr;
+   }
+}
+
+@media screen and (min-width: 576px){
+   .pokemons{
+       grid-template-columns: 1fr 1fr 1fr;
+   }
+}
+
+@media screen and (min-width: 992px){
+   .pokemons{
+       grid-template-columns: 1fr 1fr 1fr 1fr;
+   }
+}

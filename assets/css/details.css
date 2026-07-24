@@ -1,0 +1,103 @@
+.normal {
+   background-color: #6a6877;
+}
+.grass{
+   background-color: #77c850;
+} 
+.fire{
+   background-color: #ee7f30;
+} 
+.water{
+   background-color: #678fee;
+} 
+.ice{
+   background-color: #98d5d7;
+} 
+.ground{
+   background-color: #dfbf69;
+} 
+.flying {
+   background-color: #a98ff0;
+}
+.poison{
+   background-color: #a040a0;
+}
+.fighting{
+   background-color: #bf3029;
+}
+.psychic{
+   background-color: #f85888;
+}
+.dark{
+   background-color: #2c2a29;
+}
+.rock{
+   background-color: #b8a137;
+}
+.bug{
+   background-color: #a8b720;
+} 
+.ghost{
+   background-color: #6e5896;
+}
+.steel{
+   background-color: #8f8fd4;
+}
+.dragon{
+   background-color: #6f38f6;
+}
+.fairy{
+   background-color: #da9ae3;
+}
+.electric{
+   background-color: rgb(219, 216, 19);
+}
+
+.pokemonInfo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border-radius: .8rem;
+}
+
+#pokemonName{
+    font-size: 2.5rem;
+    color: white;
+    text-transform: capitalize;
+}
+
+#pokemonNumber{
+    font-size: 1.3rem;
+    color: white;
+}
+
+.photo{
+    display: flex;
+    justify-content: center;
+    border-radius: .8rem;
+    padding: 1.5rem;
+}
+
+.detalhes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: .7rem;
+    padding: 1.5rem;
+    background-color: lightgray;
+}
+
+#titleDetails{
+    display: flex;
+    margin-top: 1rem;
+    justify-self: center;
+    background-color: lightgray;
+    color: black;
+    margin: .3rem;
+    padding: .3rem;
+    border-radius: .8rem;
+    font-size: large;
+}
